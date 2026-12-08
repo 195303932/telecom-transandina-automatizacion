@@ -1,0 +1,14 @@
+# Variables de entorno y credenciales sensibles
+.env
+*.env
+
+# Bitácoras y registros de auditoría
+*.log
+
+# Respaldos de configuración generados en ejecución
+respaldos_red/
+*.cfg
+
+# Caché de Python
+__pycache__/
+*.py[cod]
